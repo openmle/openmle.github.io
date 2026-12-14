@@ -82,6 +82,8 @@ nav:
       - LightGBM: converters/lightgbm.md
       - CatBoost: converters/catboost.md
       - category_encoders: converters/category_encoders.md
+      - statsmodels: converters/statsmodels.md
+      - mlxtend: converters/mlxtend.md
   - Ecosystem: ecosystem.md
 
 extra:

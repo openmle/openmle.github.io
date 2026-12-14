@@ -80,7 +80,8 @@ comparison of native and OMLE predictions, explore the
     ```python
     from omle import export_omle
 
-    # scikit-learn, XGBoost, LightGBM, CatBoost — pass the fitted estimator.
+    # scikit-learn, XGBoost, LightGBM, CatBoost, statsmodels — pass the fitted
+    # estimator (for statsmodels, the fitted results).
     # X supplies the verification and sample rows embedded in the file.
     export_omle(sklearn_pipeline, "model.omle", X=X_test)
     ```
